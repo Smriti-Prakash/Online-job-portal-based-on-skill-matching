@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #f3f7ff;
+  --bg-secondary: #e8f0ff;
+  --card: #ffffff;
+  --text-primary: #14213d;
+  --text-secondary: #4a5c82;
+  --brand: #2563eb;
+  --brand-soft: #dbeafe;
+  --accent: #1d4ed8;
+  --success: #0f766e;
+  --warning: #b45309;
+  --shadow-soft: 0 10px 30px rgba(30, 64, 175, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Outfit", sans-serif;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 10% 10%, #bfdbfe 0%, transparent 35%),
+    radial-gradient(circle at 90% 20%, #dbeafe 0%, transparent 40%),
+    linear-gradient(160deg, var(--bg-primary) 0%, #f8fbff 40%, var(--bg-secondary) 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Sora", sans-serif;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: var(--shadow-soft);
+}
+
+.fade-in {
+  animation: fadeInUp 0.45s ease both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
